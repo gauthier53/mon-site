@@ -1,0 +1,10 @@
+# Configuration Netlify
+# Ce fichier dit à Netlify comment déployer ton site
+
+[build]
+  publish = "."       # Le dossier racine contient les fichiers à déployer
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200        # Redirige toutes les routes vers index.html (utile si tu ajoutes du JS routing)
